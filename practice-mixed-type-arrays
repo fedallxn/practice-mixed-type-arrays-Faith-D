@@ -1,1 +1,24 @@
-//Start Here
+//Task 1: Create the Profile
+let userProfile = [
+    "fedallxn", // username
+    27, //age of user
+    true, //subscription status active
+    {Location: "Missouri"}, //users location as an object
+    ["gaming", "reading", "coding"] //users hobbies as a nested array
+];
+
+//Task 2: Access and Log Profile Details
+console.log("Username is: " + userProfile[0]); //will output the string at index 0
+console.log("One hobby of user is: " + userProfile[4][1]); //will output the hobby (index 4) thats 2nd (index 1) on the list
+
+//Task 3: Modify the Profile
+userProfile = [
+    "fedallxn", 
+    28, //age of user: updated
+    true, 
+    {Location: "Missouri"}, 
+    ["gaming", "reading", "coding", "hiking"] //users hobbies as a nested array with an added hobby
+];
+
+//Task 4: Display the Updated Profile
+console.log(userProfile); //outputs the entire updated array
